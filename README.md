@@ -1,32 +1,25 @@
-<!-- YH192-Studio GitHub Profile README -->
+<!-- YH192-Studio | GitHub Profile -->
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yh192168/yh192168/main/assets/confetti-banner.svg" width="100%" alt="Animated confetti banner" />
+<img src="https://raw.githubusercontent.com/yh192168/yh192168/main/assets/confetti-banner.svg" width="100%" alt="YH192-Studio animated profile banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hello%2C+I'm+YH192-Studio.;Independent+Developer.;Exploring+Low-Level+Programming.;Build+Small.+Think+Big." alt="Animated introduction" />
+<br/>
 
-### Independent Developer · Programmer · Maker
-
-[![GitHub](https://img.shields.io/badge/GitHub-yh192168-181717?style=flat&logo=github)](https://github.com/yh192168)
-[![Projects](https://img.shields.io/badge/Projects-MINI--PROGRAMS-2ea44f?style=flat&logo=github)](https://github.com/yh192168/MINI-PROGRAMS)
+<a href="https://github.com/yh192168"><img src="https://img.shields.io/badge/GitHub-yh192168-161b22?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://github.com/yh192168/MINI-PROGRAMS"><img src="https://img.shields.io/badge/Featured-MINI--PROGRAMS-161b22?style=for-the-badge&logo=github" alt="Featured project"/></a>
 
 </div>
 
----
-
 ## About
 
-I'm an independent developer interested in software, web development, electronics, computer architecture, and experimental projects.
+Independent developer exploring the space between software and hardware. I like understanding how things work, building them from the ground up, and seeing how far careful optimization can go.
 
-I enjoy finding the limits of what can be built with minimal code and resources.
+- **Low-level:** C, Assembly, executable-size optimization
+- **Web:** HTML, CSS, JavaScript
+- **Scripting & learning:** Python, BASIC
+- **Systems & making:** Linux, electronics, KiCad
 
-- Exploring low-level programming, assembly, and executable-size optimization.
-- Building compact games, web projects, and standalone programs.
-- Developing with HTML, CSS, JavaScript, and BASIC.
-- Experimenting with electronics, embedded systems, and hardware.
-- Turning unusual ideas into working projects.
-
-## Featured Project
+## Featured work
 
 <div align="center">
 
@@ -34,55 +27,49 @@ I enjoy finding the limits of what can be built with minimal code and resources.
 
 **How small can a program become?**
 
-A collection of minimal software projects, with a focus on executable size, correctness, reproducible builds, and independent verification.
+A collection of tiny programs and experiments focused on compact binaries, correctness, reproducible builds, and verification.
 
 </div>
 
-| Project | Focus |
+| Project | What I'm exploring |
 |:--|:--|
-| Shogi | Minimal Shogi engine |
-| Othello | Compact Othello implementation |
-| Chess | Minimal Chess engine |
-| Calculator | Small four-operation calculator |
-| Pong | Tiny computer game |
-| Standalone executable | BIOS-bootable programs |
-
-[Explore the repository →](https://github.com/yh192168/MINI-PROGRAMS)
-
-## Technologies & Interests
+| Shogi | Minimal game engine |
+| Othello & Chess | Compact board-game implementations |
+| Calculator & Pong | Tiny standalone programs and games |
+| Bootable programs | Software that runs directly from a boot image |
 
 <div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![BASIC](https://img.shields.io/badge/BASIC-512BD4?style=flat)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat&logo=kicad&logoColor=white)
+[**Explore MINI-PROGRAMS →**](https://github.com/yh192168/MINI-PROGRAMS)
 
 </div>
 
-## GitHub Statistics
+## Tech stack
 
 <div align="center">
 
-[![GitHub profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yh192168&theme=github_dark)](https://github.com/yh192168)
-
-[![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yh192168&theme=github_dark)](https://github.com/yh192168)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-6E4C13?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![BASIC](https://img.shields.io/badge/BASIC-512BD4?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white)
 
 </div>
 
-## Contribution Activity
+## GitHub activity
 
 <div align="center">
 
-[![Contribution chart](https://ghchart.rshah.org/58A6FF/yh192168)](https://github.com/yh192168)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yh192168&theme=github_dark" width="100%" alt="GitHub profile summary"/>
 
-[View the full contribution history on GitHub](https://github.com/yh192168)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yh192168&theme=github_dark" height="160" alt="Most used languages"/>
+
+<img src="https://ghchart.rshah.org/58A6FF/yh192168" width="100%" alt="Contribution graph"/>
 
 </div>
 
