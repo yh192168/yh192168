@@ -1,6 +1,8 @@
 <!-- YH192-Studio GitHub Profile README -->
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/yh192168/yh192168/main/assets/confetti-banner.svg" width="100%" alt="Animated confetti banner" />
+
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Hello%2C+I'm+YH192-Studio.;Independent+Developer.;Exploring+Low-Level+Programming.;Build+Small.+Think+Big." alt="Animated introduction" />
 
 ### Independent Developer · Programmer · Maker
