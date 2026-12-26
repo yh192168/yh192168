@@ -33,13 +33,13 @@ My guiding idea: **Be original. (人間)** — create, experiment, and think ind
 
 <div align="center">
 
-<a href="https://github.com/yh192168/MINI-PROGRAMS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yh192168&repo=MINI-PROGRAMS&theme=tokyonight&hide_border=true" alt="MINI-PROGRAMS repository card"/>
-</a>
+### [MINI-PROGRAMS](https://github.com/yh192168/MINI-PROGRAMS)
 
 **How small can a program become?**
 
 A collection of tiny programs and experiments focused on compact binaries, correctness, reproducible builds, and verification.
+
+[![Repository](https://img.shields.io/badge/OPEN_REPOSITORY-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/yh192168/MINI-PROGRAMS)
 
 </div>
 
@@ -67,12 +67,13 @@ A collection of tiny programs and experiments focused on compact binaries, corre
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=yh192168&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yh192168&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<!-- Generated daily by .github/workflows/profile-stats.yml -->
+<img height="190" src="./profile/stats.svg" alt="GitHub statistics card"/>
+<img height="190" src="./profile/top-langs.svg" alt="Top languages card"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=yh192168&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak stats"/>
+<img width="72%" src="https://streak-stats.demolab.com?user=yh192168&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak stats"/>
 
 <br/>
 
@@ -84,9 +85,16 @@ A collection of tiny programs and experiments focused on compact binaries, corre
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yh192168&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=bf91f3&area=true&hide_border=true" alt="Contribution activity graph"/>
+<!-- Dynamic 31-day activity graph -->
+<img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yh192168&bg_color=1a1b27&color=70a5fd&line=00d4ff&point=bf91f3&area=true&hide_border=true" alt="Contribution activity graph"/>
 
-<img width="100%" src="https://icon.mzrdev.com/snk?username=yh192168&palette=github-dark&color_bar_by_eaten=true&show_score=true&speed=1" alt="Animated contribution snake"/>
+<!-- Generated daily by .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yh192168/yh192168/output/github-contribution-grid-snake-dark.svg"/>
+  <img width="100%" src="https://raw.githubusercontent.com/yh192168/yh192168/output/github-contribution-grid-snake.svg" alt="Animated contribution snake"/>
+</picture>
+
+<img width="100%" src="https://ghchart.rshah.org/00D4FF/yh192168" alt="GitHub contribution calendar"/>
 
 </div>
 
