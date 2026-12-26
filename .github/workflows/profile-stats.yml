@@ -8,6 +8,10 @@ on:
     branches:
       - main
 
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
@@ -41,4 +45,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
           git commit -m "Update profile statistics cards" || exit 0
+          git pull --rebase origin main
           git push
