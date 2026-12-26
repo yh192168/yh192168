@@ -77,7 +77,7 @@ A collection of tiny programs and experiments focused on compact binaries, corre
 
 <br/>
 
-<img width="95%" src="https://github-profile-trophy.vercel.app/?username=yh192168&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies"/>
+<img width="95%" src="https://github-profile-trophy-winning.vercel.app/?username=yh192168&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=8" alt="GitHub trophies"/>
 
 </div>
 
