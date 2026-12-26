@@ -1,3 +1,5 @@
+import { mkdir, writeFile } from "node:fs/promises";
+
 const username = "yh192168";
 const token = process.env.GITHUB_TOKEN;
 if (!token) throw new Error("GITHUB_TOKEN is missing");
@@ -56,6 +58,6 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="660" height="260" vi
 <text x="330" y="251" text-anchor="middle" fill="#7f8bb8" font-size="9">YH192-STUDIO · GENERATED FROM GITHUB PUBLIC PROFILE DATA</text>
 ${cards}
 </svg>`;
-await Deno.mkdir("profile", { recursive: true });
-await Deno.writeTextFile("profile/trophy.svg", svg);
+await mkdir("profile", { recursive: true });
+await writeFile("profile/trophy.svg", svg, "utf8");
 console.log(`Generated trophy.svg for ${username}: ${trophies.map(t => t.title + "=" + t.value).join(", ")}`);
