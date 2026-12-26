@@ -1,35 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Animated falling confetti banner">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101827"/>
-      <stop offset="1" stop-color="#172b46"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#58a6ff" stop-opacity=".8"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="170" rx="18" fill="url(#bg)"/>
-  <rect x="0" y="0" width="1200" height="2" fill="url(#shine)">
-    <animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/>
-  </rect>
-  <g font-family="monospace" text-anchor="middle">
-    <text x="600" y="83" fill="#f0f6fc" font-size="35" font-weight="700" letter-spacing="3">BUILD SMALL. THINK BIG.</text>
-    <text x="600" y="113" fill="#9fb6d0" font-size="13" letter-spacing="4">YH192-STUDIO  ·  INDEPENDENT DEVELOPER</text>
-  </g>
-  <g>
-    <rect x="55" y="-18" width="9" height="17" rx="2" fill="#58a6ff"><animateTransform attributeName="transform" type="translate" values="0 0;12 205" dur="4.8s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 60 -9;260 60 -9" dur="4.8s" repeatCount="indefinite"/></rect>
-    <rect x="145" y="-25" width="7" height="13" rx="2" fill="#f2cc60"><animateTransform attributeName="transform" type="translate" values="0 0;-18 205" dur="5.7s" begin=".8s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 148 -18;320 148 -18" dur="5.7s" begin=".8s" repeatCount="indefinite"/></rect>
-    <circle cx="245" cy="-12" r="5" fill="#3fb950"><animate attributeName="cy" values="-12;190" dur="4.3s" begin="1.2s" repeatCount="indefinite"/></circle>
-    <rect x="350" y="-20" width="8" height="15" rx="2" fill="#ff7b72"><animateTransform attributeName="transform" type="translate" values="0 0;22 210" dur="5.2s" begin=".3s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 354 -12;360 354 -12" dur="5.2s" begin=".3s" repeatCount="indefinite"/></rect>
-    <circle cx="465" cy="-10" r="4" fill="#d2a8ff"><animate attributeName="cy" values="-10;190" dur="5s" begin="1.7s" repeatCount="indefinite"/></circle>
-    <rect x="555" y="-24" width="8" height="14" rx="2" fill="#58a6ff"><animateTransform attributeName="transform" type="translate" values="0 0;-10 210" dur="4.6s" begin="2s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 559 -17;300 559 -17" dur="4.6s" begin="2s" repeatCount="indefinite"/></rect>
-    <rect x="665" y="-15" width="9" height="16" rx="2" fill="#f2cc60"><animateTransform attributeName="transform" type="translate" values="0 0;18 210" dur="5.4s" begin=".5s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 669 -7;340 669 -7" dur="5.4s" begin=".5s" repeatCount="indefinite"/></rect>
-    <circle cx="775" cy="-12" r="5" fill="#3fb950"><animate attributeName="cy" values="-12;190" dur="4.9s" begin="2.4s" repeatCount="indefinite"/></circle>
-    <rect x="875" y="-22" width="8" height="14" rx="2" fill="#ff7b72"><animateTransform attributeName="transform" type="translate" values="0 0;-16 210" dur="5.8s" begin="1.1s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 879 -15;280 879 -15" dur="5.8s" begin="1.1s" repeatCount="indefinite"/></rect>
-    <circle cx="990" cy="-10" r="4" fill="#d2a8ff"><animate attributeName="cy" values="-10;190" dur="4.5s" begin=".6s" repeatCount="indefinite"/></circle>
-    <rect x="1090" y="-18" width="9" height="16" rx="2" fill="#58a6ff"><animateTransform attributeName="transform" type="translate" values="0 0;15 210" dur="5.1s" begin="1.5s" repeatCount="indefinite"/><animateTransform attributeName="transform" additive="sum" type="rotate" values="0 1094 -10;330 1094 -10" dur="5.1s" begin="1.5s" repeatCount="indefinite"/></rect>
-    <circle cx="1150" cy="-12" r="5" fill="#f2cc60"><animate attributeName="cy" values="-12;190" dur="5.3s" begin="2.2s" repeatCount="indefinite"/></circle>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="YH192-Studio animated developer banner">
+<defs>
+<linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d18"/><stop offset=".55" stop-color="#101d32"/><stop offset="1" stop-color="#142b43"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#58a6ff" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#8bdbff" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#2f81f7" stop-opacity=".22"/><stop offset="1" stop-color="#2f81f7" stop-opacity="0"/></radialGradient>
+<clipPath id="clip"><rect width="1200" height="300" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="300" fill="url(#base)"/><circle cx="920" cy="145" r="300" fill="url(#glow)"/>
+<circle cx="920" cy="145" r="180" fill="none" stroke="#79c0ff" stroke-opacity=".13"/>
+<circle cx="920" cy="145" r="230" fill="none" stroke="#79c0ff" stroke-opacity=".10" stroke-dasharray="3 12"><animateTransform attributeName="transform" type="rotate" from="0 920 145" to="360 920 145" dur="90s" repeatCount="indefinite"/></circle>
+<path d="M760 0 L1200 0 L1200 300 L1000 300 Z" fill="#58a6ff" opacity=".025"/>
+<g fill="#9ccfff"><circle cx="810" cy="58" r="2"><animate attributeName="opacity" values=".15;.8;.15" dur="4s" repeatCount="indefinite"/></circle><circle cx="1080" cy="82" r="2"><animate attributeName="opacity" values=".8;.2;.8" dur="5s" repeatCount="indefinite"/></circle><circle cx="1035" cy="230" r="1.8"><animate attributeName="opacity" values=".2;.9;.2" dur="3.5s" repeatCount="indefinite"/></circle><circle cx="870" cy="250" r="1.5"><animate attributeName="opacity" values=".8;.15;.8" dur="4.5s" repeatCount="indefinite"/></circle></g>
+<path d="M0 246 H1200" stroke="#79c0ff" stroke-opacity=".10"/>
+<rect x="-350" y="0" width="240" height="300" fill="url(#accent)" opacity=".13" transform="skewX(-20)"><animate attributeName="x" values="-450;1450" dur="12s" repeatCount="indefinite"/></rect>
+<text x="82" y="112" fill="#8b949e" font-family="monospace" font-size="15" letter-spacing="5">INDEPENDENT DEVELOPER / MAKER</text>
+<text x="78" y="177" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">YH192-Studio</text>
+<rect x="82" y="205" width="72" height="3" rx="1.5" fill="#58a6ff"/>
+<text x="82" y="238" fill="#b8c7d9" font-family="monospace" font-size="17" letter-spacing="1">SOFTWARE · WEB · LOW-LEVEL · HARDWARE</text>
+<text x="1115" y="270" fill="#8b949e" font-family="monospace" font-size="11" text-anchor="end" letter-spacing="2">BUILD SMALL. THINK BIG.</text>
+</g></svg>
